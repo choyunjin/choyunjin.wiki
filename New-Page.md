@@ -1,1 +1,1 @@
-new page.
+new page. [[New Page]] [link](<New Page>)
