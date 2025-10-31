@@ -1,1 +1,1 @@
-main page. [[Home]] [link]([Home])
+main page. [[Home]] [link](Home)
